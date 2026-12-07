@@ -14,8 +14,12 @@ author_profile: true
 * Dr. Tu presented “Infrastructure Access and Health Equity in a Changing World: An Integrated Global Assessment” during [GIS Day 2026 at Yale University](https://geospatial.yale.edu/gis-day-2026){:target="_blank"}.
 * Dr. Tu gave a guest lecture on “Remote Sensing of Land Cover Change” for *New Digital Worlds of Geographic Information Science* (GSCU 1500) in UConn’s Department of Geography, Sustainability, Community, and Urban Studies. Many thanks to Prof. Peter Chen for the invitation!
 
+![](https://thutyecology.github.io/images/guest_lecture_digital_earth.jpg){:height="700px" width="1000px"}
+
 **October 2026**
 * Dr. Tu gave a guest lecture titled “Spatial Data Science for Environmental Change, Human–Environment Interactions, and Climate Adaptation” for *Introduction to Spatial Data Science* (GSCU 3512) in UConn’s Department of Geography, Sustainability, Community, and Urban Studies. Many thanks to Prof. Hanlin Zhou for the invitation!
+
+![](https://thutyecology.github.io/images/guest_lecture_spatial_data_science.jpg){:height="700px" width="1000px"}
 
 **May 2026**
 * Dr. Tu started a new position as a Postdoctoral Research Associate at the University of Connecticut.
