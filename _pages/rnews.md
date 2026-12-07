@@ -6,6 +6,17 @@ author_profile: true
 ---
 
 --------------------------------------------------
+**December 2026**
+* Dr. Tu received a [**2026–2027 Seed Grant**](https://geography.uconn.edu/2026/12/03/gscu-researchers-receive-uconn-ibacs-seed-grant/){:target="_blank"} from UConn’s Institute for the Brain and Cognitive Sciences (IBACS). As principal investigator, she leads project [“Using AI to Understand How Sexual Minority Men Perceive Neighborhood Safety”](https://braincognitivesciences.institute.uconn.edu/2026/12/01/seed-grant-recipients-2026-2027/){:target="_blank"} with co-investigators Dr. Hanlin Zhou, Ludwig Chen, Dr. Chenglin Hong, and Jie Zhao.
+* Dr. Tu gave a research talk titled “Remote Sensing and GeoAI for Coupled Human–Environment Systems: Environmental Change and Climate Adaptation” at the [Global Environmental Remote Sensing (GERS) Laboratory](https://gerslab.cahnr.uconn.edu/){:target="_blank"} in UConn’s Department of Natural Resources and the Environment. Many thanks to Prof. Zhe Zhu for the invitation!
+
+**November 2026**
+* Dr. Tu presented “Infrastructure Access and Health Equity in a Changing World: An Integrated Global Assessment” during [GIS Day 2026 at Yale University](https://geospatial.yale.edu/gis-day-2026){:target="_blank"}.
+* Dr. Tu gave a guest lecture on “Remote Sensing of Land Cover Change” for *New Digital Worlds of Geographic Information Science* (GSCU 1500) in UConn’s Department of Geography, Sustainability, Community, and Urban Studies. Students compared satellite images of the Storrs campus to see how its land cover had changed over time. Many thanks to Prof. Peter Chen for the invitation!
+
+**October 2026**
+* Dr. Tu gave a guest lecture titled “Spatial Data Science for Environmental Change, Human–Environment Interactions, and Climate Adaptation” for *Introduction to Spatial Data Science* (GSCU 3512) in UConn’s Department of Geography, Sustainability, Community, and Urban Studies. Many thanks to Prof. Hanlin Zhou for the invitation!
+
 **May 2026**
 * Dr. Tu started a new position as a Postdoctoral Research Associate at the University of Connecticut.
 
