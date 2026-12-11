@@ -7,7 +7,7 @@ author_profile: true
 
 --------------------------------------------------
 **December 2026**
-* Dr. Tu won the **1st Place** in the three-minute presentation competition at [UConn’s 2026 Postdoc Research Day](https://grad.uconn.edu/2026/07/01/2026-postdoc-research-day/){:target="_blank"}.
+* Dr. Tu won the **1st Place** in the 3-minute presentation competition at [UConn’s 2026 Postdoc Research Day](https://grad.uconn.edu/2026/07/01/2026-postdoc-research-day/){:target="_blank"}.
 * Dr. Tu received a [**2026–2027 Seed Grant**](https://geography.uconn.edu/2026/12/03/gscu-researchers-receive-uconn-ibacs-seed-grant/){:target="_blank"} from UConn’s Institute for the Brain and Cognitive Sciences (IBACS). As principal investigator, she leads the project [“Using AI to Understand How Sexual Minority Men Perceive Neighborhood Safety”](https://braincognitivesciences.institute.uconn.edu/2026/12/01/seed-grant-recipients-2026-2027/){:target="_blank"} with co-investigators from UConn’s Geography Department and School of Social Work.
 * Dr. Tu gave a research talk titled “Remote Sensing and GeoAI for Coupled Human–Environment Systems: Environmental Change and Climate Adaptation” at the [Global Environmental Remote Sensing (GERS) Laboratory](https://gerslab.cahnr.uconn.edu/){:target="_blank"} in UConn’s Department of Natural Resources and the Environment. Many thanks to Prof. Zhe Zhu for the invitation!
 
